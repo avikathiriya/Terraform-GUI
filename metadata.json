@@ -1,0 +1,6 @@
+{
+  "name": "Terraform Visual Studio",
+  "description": "Design Infrastructure Visually. Generate Terraform. Deploy with Confidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
